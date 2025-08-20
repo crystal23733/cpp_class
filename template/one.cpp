@@ -38,6 +38,14 @@ T getArraySum(const T arr[], int n) {
     }
     return sum;
 }
+template<>
+string getArraySum<string>(const string arr[], int n) {
+    string sum = arr[0];
+    for(int i = 1; i < n; i++) {
+        sum += " " + arr[i];
+    }
+    return sum;
+}
 
 int main() {
     int iarr[5] = {3,1,4,1,5};
